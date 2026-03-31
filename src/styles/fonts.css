@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Lato:wght@300;400;700;900&family=Urbanist:wght@300;400;500;600;700&family=Neuton:wght@200;300;400;700&family=Tenor+Sans&display=swap');
+
+/* -------------------------------------------------------
+   Map Figma-exported font-family names → real Google Fonts
+   The Tailwind arbitrary-value classes embed the Figma name
+   directly in the class string, e.g.
+     font-['Marcellus:Regular',sans-serif]
+   These attribute-selector overrides fix the font-family so
+   the correct typeface is displayed.
+------------------------------------------------------- */
+
+/* Marcellus Regular */
+[class*="'Marcellus:Regular'"] {
+  font-family: 'Marcellus', serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+
+/* Playfair Display – Italic */
+[class*="'Playfair_Display:Italic'"] {
+  font-family: 'Playfair Display', serif !important;
+  font-style: italic !important;
+}
+
+/* Playfair Display – Medium Italic (must come after Italic rule) */
+[class*="'Playfair_Display:Medium_Italic'"] {
+  font-family: 'Playfair Display', serif !important;
+  font-style: italic !important;
+  font-weight: 500 !important;
+}
+
+/* Playfair Display – Medium */
+[class*="'Playfair_Display:Medium',"] {
+  font-family: 'Playfair Display', serif !important;
+  font-style: normal !important;
+  font-weight: 500 !important;
+}
+
+/* Lato – Regular */
+[class*="'Lato:Regular'"] {
+  font-family: 'Lato', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+
+/* Lato – Medium (Lato has no 500, so use 400) */
+[class*="'Lato:Medium'"] {
+  font-family: 'Lato', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+
+/* Lato – SemiBold (use 700 as closest) */
+[class*="'Lato:SemiBold'"] {
+  font-family: 'Lato', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 700 !important;
+}
+
+/* Urbanist – Medium */
+[class*="'Urbanist:Medium'"] {
+  font-family: 'Urbanist', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 500 !important;
+}
+
+/* Neuton – Regular */
+[class*="'Neuton:Regular'"] {
+  font-family: 'Neuton', serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+
+/* Tenor Sans – Regular */
+[class*="'Tenor_Sans:Regular'"] {
+  font-family: 'Tenor Sans', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+}
+
+/* Hide scrollbar utility used in retreat carousel */
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
